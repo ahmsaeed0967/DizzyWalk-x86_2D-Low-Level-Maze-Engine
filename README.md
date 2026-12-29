@@ -29,9 +29,9 @@ Everything — the game logic, the user interface, the file I/O, the sound effec
 
 ## 📸 Project Preview
 
-![Screens from the game](docs/demo.gif)
+![Gameplay demo](docs/demo.gif)
 
-[Watch the captioned walkthrough](docs/demo.mp4) (30 seconds, made from the screenshots below)
+[Watch the full gameplay video](docs/demo.mp4) (65 seconds, with captions)
 
 | Screen | Description |
 |--------|-------------|
