@@ -31,7 +31,7 @@ Everything — the game logic, the user interface, the file I/O, the sound effec
 
 ![Gameplay demo](docs/demo.gif)
 
-[Watch the full gameplay video](docs/demo.mp4) (65 seconds, with captions)
+[Watch the full gameplay video](https://cdn.jsdelivr.net/gh/ahmsaeed0967/DizzyWalk-x86_2D-Low-Level-Maze-Engine@main/docs/demo.mp4) (65 seconds, with captions)
 
 | Screen | Description |
 |--------|-------------|
