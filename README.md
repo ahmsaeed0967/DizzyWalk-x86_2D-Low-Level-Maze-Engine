@@ -29,10 +29,14 @@ Everything — the game logic, the user interface, the file I/O, the sound effec
 
 ## 📸 Project Preview
 
+![Screens from the game](docs/demo.gif)
+
+[Watch the captioned walkthrough](docs/demo.mp4) (30 seconds, made from the screenshots below)
+
 | Screen | Description |
 |--------|-------------|
 | ![Welcome Screen](Game%20Screens%20Images/screen1.png) | **Welcome Screen** — Intro banner with team credits |
-| ![Retro Splash](Game%20Screens%20Images/Screen2.png) | **Retro Arcade Splash** — Animated start screen |
+| ![Retro Splash](Game%20Screens%20Images/screen2.png) | **Retro Arcade Splash** — Animated start screen |
 | ![Game Mode Menu](Game%20Screens%20Images/screen3.png) | **Mission Select Menu** — Choose your play mode |
 | ![Maze Gameplay](Game%20Screens%20Images/screen4.png) | **Live Maze** — KeyBoard Mode with Limited Run |
 | ![Status Panel](Game%20Screens%20Images/screen5.png) | **Game Over** — Quit by Player |
